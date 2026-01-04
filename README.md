@@ -4,6 +4,10 @@ A Doodle Jump implementation using the Canvas API. Achieves high-performance ren
 
 English | [日本語](README_ja.md)
 
+## 🌐 Live Demo
+
+Play the game online: [https://kmh-no3.github.io/game_L912_Doodle_Jump/](https://kmh-no3.github.io/game_L912_Doodle_Jump/)
+
 ## Features
 
 - Rendering using Canvas 2D API

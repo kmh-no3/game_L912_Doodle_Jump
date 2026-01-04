@@ -4,6 +4,10 @@ Canvas APIを使用したドゥードルジャンプの実装です。高パフ�
 
 [English](README.md) | 日本語
 
+## 🌐 ライブデモ
+
+ゲームをオンラインでプレイ: [https://kmh-no3.github.io/game_L912_Doodle_Jump/](https://kmh-no3.github.io/game_L912_Doodle_Jump/)
+
 ## 特徴
 
 - Canvas 2D APIを使用した描画
